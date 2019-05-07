@@ -27,3 +27,15 @@
 	뛰어쓰기 2번
 	<br>
 
+[Links]
+	[link name] (link)
+	<주소 그대로>
+
+[Image]
+	! [image name] (link)
+
+[Horizontal Rule]
+	---
+	***
+	___
+
