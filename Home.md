@@ -1,1 +1,1 @@
-#Welcome to the static-page1 wiki!
+# Welcome to the static-page1 wiki!
