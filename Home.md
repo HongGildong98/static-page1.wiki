@@ -6,8 +6,22 @@
 
 
 1. order
-  1. order
+      1. order
 2. order
-  - unorder
-  * unorder
-  + unorder
+      - unorder
+      * unorder
+      + unorder
+
+[Code Emphasis]
+	`inline`
+	```html
+	blahblah
+	```
+[BlockQuote]
+	>인용문
+	>>중첩 인용문
+
+[줄바꿈]
+	뛰어쓰기 2번
+	<br>
+
